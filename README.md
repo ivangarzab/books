@@ -1,2 +1,2 @@
-# books
-List of books for easier access
+# List of Books
+- Karl Marx - Capital Vol. 1
